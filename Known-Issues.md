@@ -1,0 +1,1 @@
+* Any clip variants (player, clip, NPC clip, etc.) are treated as normal clip.
