@@ -1,0 +1,1 @@
+[JBN BSP Lump Tools](https://code.google.com/archive/p/jbn-bsp-lump-tools/) - the v2 decompiler is recommended for decompiling Nightfire maps. As much as I disparage Java, the JAR version does run cross-platform.
